@@ -5,7 +5,8 @@ The modules in AMIBIOS8 are listed as follows:
 
 ***
 
-## Modules list and escription
+## Modules list and description
+
 
 * **08** - Bootblock
 * **04**
