@@ -6,5 +6,6 @@ Main sections are:
 * [AMIBIOS8](https://github.com/antinomy-au/BIOS/wiki/AMIBIOS8)
 * Award 4.51
 * Award 6
+* Asus BIOS (Award Medallion, Phoenix)
 * [General modifications](https://github.com/antinomy-au/BIOS/wiki/General-modifications)
 
