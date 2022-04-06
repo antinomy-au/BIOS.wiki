@@ -1,0 +1,1 @@
+https://sites.google.com/site/pinczakko/ - Pinczakkos site, highly recommended. Start with Award BIOS file structure and slowly move deeper.
