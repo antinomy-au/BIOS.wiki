@@ -24,6 +24,9 @@ The modules in AMIBIOS8 are listed as follows:
 ![21](https://user-images.githubusercontent.com/103080794/161884945-129aa9d1-579b-4927-9e77-ab239fd0c760.png)
 
 * **20** - [Option ROM](https://github.com/antinomy-au/BIOS/wiki/General-modifications#option-rom-mods)
-* **11** - CPU microcode module
+* **11** - CPU microcode module. Contain CPU microcodes that can be viewed via AMIBCP.
+
+![Microcodes](https://user-images.githubusercontent.com/103080794/161887624-970ff8f0-4929-455e-9086-221b4c2758ec.png)
+
 * **06**
 * **80**
