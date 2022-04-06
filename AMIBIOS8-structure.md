@@ -14,8 +14,8 @@ The modules in AMIBIOS8 are listed as follows:
 
 ![ROMID](https://user-images.githubusercontent.com/103080794/161885873-ec86c31b-6265-48b2-9000-173d0cc2733a.png)
 
-* **0E**
-* **1A**
+* **0E** - Full screen logo at BIOS startup.
+* **1A** - AMI logo in the upper right corner during POST. Similar to EPA logo during Award BIOS POST.
 * **18**
 * **19**
 * **1B** - Main BIOS. The one we are going to work with the most.
