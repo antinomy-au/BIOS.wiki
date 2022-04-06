@@ -6,3 +6,4 @@ Main sections are:
 * AMIBIOS8
 * Award 4.51
 * Award 6
+* General modifications
