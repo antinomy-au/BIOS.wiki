@@ -4,7 +4,10 @@
 
 * **08** - Bootblock
 * **04**
-* **0C**
+* **0C** - contains ROMID, the ID of current BIOS.
+
+![ROMID](https://user-images.githubusercontent.com/103080794/161885873-ec86c31b-6265-48b2-9000-173d0cc2733a.png)
+
 * **0E**
 * **1A**
 * **18**
