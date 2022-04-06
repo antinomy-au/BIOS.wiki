@@ -28,5 +28,8 @@ The modules in AMIBIOS8 are listed as follows:
 
 ![Microcodes](https://user-images.githubusercontent.com/103080794/161887624-970ff8f0-4929-455e-9086-221b4c2758ec.png)
 
-* **06**
+* **06** - contains DMI tables
+
+![DMI](https://user-images.githubusercontent.com/103080794/161888254-16bde387-8381-4911-a228-b98a0d709c9f.PNG)
+
 * **80**
