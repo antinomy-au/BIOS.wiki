@@ -32,4 +32,4 @@ The modules in AMIBIOS8 are listed as follows:
 
 ![DMI](https://user-images.githubusercontent.com/103080794/161888254-16bde387-8381-4911-a228-b98a0d709c9f.PNG)
 
-* **80**
+* **80** - ROM information
