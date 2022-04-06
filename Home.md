@@ -6,5 +6,5 @@ Main sections are:
 * AMIBIOS8
 * Award 4.51
 * Award 6
-* General modifications
+* [General modifications](https://github.com/antinomy-au/BIOS/wiki/General-modifications)
 
